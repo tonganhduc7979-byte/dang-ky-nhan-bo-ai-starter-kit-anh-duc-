@@ -1,0 +1,6 @@
+{
+  "name": "AI Starter Kit Landing Page",
+  "description": "Trang đăng ký nhận Bộ AI Starter Kit giúp sử dụng ChatGPT hiệu quả hơn mỗi ngày với 20 prompt thực chiến, checklist 30 ngày và hướng dẫn viết prompt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
